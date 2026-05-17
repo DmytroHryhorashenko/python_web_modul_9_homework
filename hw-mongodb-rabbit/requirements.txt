@@ -1,0 +1,6 @@
+mongoengine
+pymongo
+redis
+faker
+pika
+scrapy>=2.11.0
